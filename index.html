@@ -15,13 +15,13 @@
  
 <nav class="pink lighten-3">
      <div class="nav-wrapper container">
-        <a href="index.html" class="brand-logo"></a>
+        <a href="./" class="brand-logo"></a>
     <a href="#!" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
         <img src="imagenes_proyecto/buen_mood_logo.png" alt="logo" style="width: 100px; height: 100px;">
     </a>
         <ul class="right hide-on-med-and-down">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li class="active"><a href="info.html">Información</a></li>
+                    <li class="active"><a href="./" aria-current="page">Inicio</a></li>
+                    <li><a href="info.html">Información</a></li>
                     <li><a href="productos.html">Productos</a></li>
                     <li><a href="login.html">Iniciar Sesión</a></li>
                     <li><a href="register.html">Registro</a></li>
@@ -30,7 +30,7 @@
 </nav>
 
 <ul class="sidenav" id="mobile-demo">
-    <li class="active"><a href="index.html">Inicio</a></li>
+    <li class="active"><a href="./" class="sidenav-close" aria-current="page">Inicio</a></li>
     <li><a href="info.html">Información</a></li>
     <li><a href="productos.html">Productos</a></li>
     <li><a href="login.html">Iniciar Sesión</a></li>
@@ -97,6 +97,13 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             M.Sidenav.init(document.querySelectorAll('.sidenav'));
+            document.querySelectorAll('a[aria-current="page"]').forEach(function(link) {
+                link.addEventListener('click', function(event) {
+                    if (event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+                        event.preventDefault();
+                    }
+                });
+            });
         });
     </script>
 </body>
