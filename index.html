@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buen mood</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link type="text/css"  rel="stylesheet" href="css/materialize.min.css"> 
+    <link rel="icon" href="imagenes_proyecto/buen_mood_logo.png" class="x-icon" type="image/x-icon">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+ 
+<nav class="pink lighten-3">
+     <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo"></a>
+    <a href="#!" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+        <img src="imagenes_proyecto/buen_mood_logo.png" alt="logo" style="width: 100px; height: 100px;">
+    </a>
+        <ul class="right hide-on-med-and-down">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li class="active"><a href="info.html">Información</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="login.html">Iniciar Sesión</a></li>
+                    <li><a href="register.html">Registro</a></li>
+                </ul>
+  </div>
+</nav>
+
+<ul class="sidenav" id="mobile-demo">
+    <li class="active"><a href="index.html">Inicio</a></li>
+    <li><a href="info.html">Información</a></li>
+    <li><a href="productos.html">Productos</a></li>
+    <li><a href="login.html">Iniciar Sesión</a></li>
+    <li><a href="register.html">Registro</a></li>
+</ul>
+
+
+       
+
+
+
+<!-- CONTENIDO -->
+<div class="container">
+  <h3 class="center pink-text">Bienvenida a Buen Mood</h3>
+    <div class="row">
+
+    <div class="col s12 m6 center-align">
+      <img src="imagenes_proyecto/producto1.png" class="responsive-img" style="width:200px;">
+    </div>
+
+    <div class="col s12 m6">
+      <p>
+        Bienvenida a Buen Mood, tu tienda de ropa deportiva con estilo, comodidad y calidad.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+ <footer class="page-footer pink lighten-3">
+          <div class="container">
+            <div class="row">
+              <div class="col l6 s12">
+                <h5 class="white-text">Buen Mood</h5>
+                <p class="grey-text text-lighten-4">El deporte va de la mano con tu estilo</p>
+              </div>
+              <div class="col l4 offset-l2 s12">
+                <h5 class="white-text">Links</h5>
+                <ul>
+                  <li><a class="grey-text text-lighten-3" href="#!">
+                    <img src="imagenes_proyecto/facebook.png" alt="logo_facebookj" style="width: 50px; height: 50px;">
+                    Buen Mood</a></li>
+                  <li><a class="grey-text text-lighten-3" href="#!">
+                    <img src="imagenes_proyecto/tiktok.png" alt="logo_tiktok" style="height: 50px; width: 50px;">
+                    Buen Mood</a></li>
+                  <li><a class="grey-text text-lighten-3" href="#!">
+                    <img src="imagenes_proyecto/instagram.png" alt="logo_instagram" style="width: 50px; height: 50px;">
+                    Buen Moood</a></li>
+                  <li><a class="grey-text text-lighten-3" href="#!">
+                    <img src="imagenes_proyecto/whatsapp.png" alt="logo whatsapp" style="height: 50px; width: 50px;">
+                    Buen Mood</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="footer-copyright">
+            <div class="container">
+            Islena Caldas
+            <a class="grey-text text-lighten-4 right" href="#!">More Links</a>
+            </div>
+          </div>
+        </footer>  
+    <script src="js/materialize.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            M.Sidenav.init(document.querySelectorAll('.sidenav'));
+        });
+    </script>
+</body>
+</html>
